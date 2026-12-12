@@ -1,0 +1,4 @@
+Okay so
+Some primary values to use with this shit show. The value 0x5583 is the address marker equal to the ID 0 of the Epson remote. 
+Since I do not have the actual remote, I was not able to record those or find them anywhere. If you find something that works, feel free to test it with it. 
+Just note that the values here are not full codes that it blinks. The actual IR codes are made up of combo of address, command, repeat count.
